@@ -1,0 +1,9 @@
+power:
+  bus_voltage_v: [27.0, 29.0]
+  bus_current_a: [0.0, 6.0]
+thermal:
+  payload_temp_c: [-10.0, 50.0]
+  battery_temp_c: [0.0, 45.0]
+comms:
+  rssi_dbm: [-120.0, -60.0]
+  ber: [0.0, 1e-4]

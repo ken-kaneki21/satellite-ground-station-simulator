@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+
+# Logs & reports (generated)
+logs/
+reports/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
